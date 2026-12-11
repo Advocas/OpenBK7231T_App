@@ -909,7 +909,5 @@
 #define ENABLE_TIME_SUNRISE_SUNSET 1
 #endif
 
-
-
 // closing OBK_CONFIG_H
 #endif
