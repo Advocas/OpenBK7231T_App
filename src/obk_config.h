@@ -902,6 +902,14 @@
 #undef ENABLE_LOG2LFS
 #endif
 
+#ifdef PLATFORM_RTL8710B
+#undef ENABLE_TIME_DST
+#define ENABLE_TIME_DST 1
+#undef ENABLE_TIME_SUNRISE_SUNSET
+#define ENABLE_TIME_SUNRISE_SUNSET 1
+#endif
+
+
 
 // closing OBK_CONFIG_H
 #endif
